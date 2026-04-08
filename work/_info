@@ -1,0 +1,45 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\altera\13.1\modelsim_ase\win32aloem
+vEx2_OR
+Z1 !s100 hSD1L@z[oDS^l1;6I=^<G2
+Z2 IWb8>ChZzh1=ZUJ2;Tf[lZ1
+Z3 VYfliPh^TfB6O=FTZ0CUe30
+Z4 dC:\Users\360\Documents\ST\Lab4
+Z5 w1775662714
+Z6 8C:/Users/360/Documents/ST/Lab4/Ex2_name_OR.v
+Z7 FC:/Users/360/Documents/ST/Lab4/Ex2_name_OR.v
+L0 1
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -reportprogress|300|-work|work|C:/Users/360/Documents/ST/Lab4/Ex2_name_OR.v|
+Z10 o-work work -O0
+Z11 n@ex2_@o@r
+!i10b 1
+!s85 0
+Z12 !s108 1775666270.110000
+Z13 !s107 C:/Users/360/Documents/ST/Lab4/Ex2_name_OR.v|
+!s101 -O0
+vLab4
+!i10b 1
+!s100 o6Ab?PCjT:_^^]XY^UA;50
+IjB=Jc=GMdjJaf7<7a;8Ve2
+Z14 VG@0n9_G`VEA8[64ikGfYY0
+R4
+w1775666257
+Z15 8C:/Users/360/Documents/ST/Lab4/Lab4.v
+Z16 FC:/Users/360/Documents/ST/Lab4/Lab4.v
+L0 1
+R8
+r1
+!s85 0
+31
+!s108 1775666270.163000
+!s107 C:/Users/360/Documents/ST/Lab4/Lab4.v|
+Z17 !s90 -reportprogress|300|-work|work|C:/Users/360/Documents/ST/Lab4/Lab4.v|
+!s101 -O0
+R10
+Z18 n@lab4

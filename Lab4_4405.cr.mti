@@ -1,0 +1,15 @@
+C:/Users/360/Documents/ST/Lab4/Lab4.v {1 {vlog -work work C:/Users/360/Documents/ST/Lab4/Lab4.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module Lab4
+
+Top level modules:
+	Lab4
+
+} {} {}} C:/Users/360/Documents/ST/Lab4/Ex2_name_OR.v {1 {vlog -work work C:/Users/360/Documents/ST/Lab4/Ex2_name_OR.v
+Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+-- Compiling module Ex2_OR
+
+Top level modules:
+	Ex2_OR
+
+} {} {}}
